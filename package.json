@@ -1,0 +1,23 @@
+{
+  "name": "clear",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/savgunrohewal/node-weather-cli.git"
+  },
+  "keywords": [],
+  "author": "Savgun Kaur Rohewal",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/savgunrohewal/node-weather-cli/issues"
+  },
+  "homepage": "https://github.com/savgunrohewal/node-weather-cli#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
